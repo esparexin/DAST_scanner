@@ -26,7 +26,7 @@
     "@securityscan/knowledge-base": "workspace:*",
     "@securityscan/shared": "workspace:*",
     "@securityscan/api-parser": "workspace:*",
-    "zod": "^3.23.0"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "typescript": "^5.5.0",
