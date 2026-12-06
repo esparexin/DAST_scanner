@@ -25,7 +25,7 @@
     "@securityscan/check-misconfiguration": "workspace:*",
     "@securityscan/security-rules": "workspace:*",
     "bullmq": "^5.0.0",
-    "mongoose": "^8.5.0"
+    "mongoose": "^8.24.10"
   },
   "devDependencies": {
     "typescript": "^5.5.0",
